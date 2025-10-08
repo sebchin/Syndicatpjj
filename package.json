@@ -1,0 +1,20 @@
+{
+  "name": "syndicatpjj",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "mobile:setup": "npx cap init",
+    "android:debug": "npx cap run android --debug",
+    "android:build": "npx cap build android",
+    "android:run": "npx cap run android"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/core": "^3.0.0",
+    "@capacitor/android": "^3.0.0",
+    "@capacitor/cli": "^3.0.0"
+  }
+}
